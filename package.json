@@ -1,0 +1,14 @@
+{
+  "name": "week5-array",
+  "version": "1.0.0",
+  "description": "",
+  "main": "arrayMethod_F1D02310095.js",
+  "scripts": {
+    "start": "node arrayMethod_F1D02310095.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
